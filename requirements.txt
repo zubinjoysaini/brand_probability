@@ -1,0 +1,5 @@
+streamlit==1.52.1
+pandas==2.3.3
+plotly==6.5.0
+openai==2.9.0
+python-dotenv==1.2.1
